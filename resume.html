@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ke (Coco) Zhao — Résumé</title>
+<meta name="description" content="Résumé of Ke (Coco) Zhao, software engineer and tech lead at Amazon: agent evaluation, MCP, AI security.">
+<link rel="canonical" href="https://cocozhao321.github.io/resume.html">
+<style>
+  :root { --ink:#14161c; --muted:#555c6b; --accent:#5b3df5; --rule:#e3e3e0; }
+  * { box-sizing:border-box; margin:0; }
+  body { font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif; color:var(--ink); line-height:1.5; font-size:15px; }
+  main { max-width:820px; margin:0 auto; padding:3rem 1.5rem 4rem; }
+  h1 { font-size:2rem; letter-spacing:-.02em; }
+  .sub { color:var(--muted); margin:.35rem 0 1rem; }
+  .contact { font-size:.9rem; color:var(--muted); border-bottom:2px solid var(--ink); padding-bottom:1rem; }
+  .contact a { color:var(--accent); text-decoration:none; }
+  h2 { font-size:.8rem; text-transform:uppercase; letter-spacing:.1em; color:var(--accent); margin:1.8rem 0 .7rem; }
+  .job { margin-bottom:1.2rem; }
+  .job-head { display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+  .job h3 { font-size:1.02rem; }
+  .when { color:var(--muted); font-size:.88rem; white-space:nowrap; }
+  ul { padding-left:1.1rem; margin-top:.4rem; }
+  li { margin:.28rem 0; }
+  .skills p { margin:.3rem 0; }
+  .skills b { font-weight:600; }
+  .print-btn { margin-top:2rem; padding:.6rem 1.1rem; border:1px solid var(--rule); border-radius:10px; background:#fff; cursor:pointer; font:inherit; }
+  @media print { .print-btn { display:none; } main { padding:0; } body { font-size:13.5px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Ke (Coco) Zhao</h1>
+  <p class="sub">Software Engineer &amp; Tech Lead — trustworthy AI agent platforms: evaluation, governed data access (MCP), AI security</p>
+  <p class="contact">Seattle, WA · <a href="mailto:cocozhao321@gmail.com">cocozhao321@gmail.com</a> · <a href="https://cocozhao321.github.io/">cocozhao321.github.io</a> · <a href="https://www.linkedin.com/in/coco-zhao-8555b3126/">LinkedIn</a> · <a href="https://scholar.google.com/citations?user=1sRV25IAAAAJ">Google Scholar</a></p>
+
+  <h2>Experience</h2>
+  <div class="job">
+    <div class="job-head"><h3>Software Engineer, Tech Lead · Amazon</h3><span class="when">Jul 2022 – Present · Seattle, WA</span></div>
+    <ul>
+      <li><b>Lead agent evaluation</b> for a multi-agent customer-service platform: strategy, roadmap, CI/CD release gates scoring agents against ground truth, production reliability scoring (critic agent + daily signal models), red-teaming. Now the shared standard for the organization's agent framework.</li>
+      <li><b>Founded the MCP platform</b> giving agents one secure, auditable path to highly sensitive customer data (authN, fine-grained authZ, data classification); reusable framework cut new MCP server build time from <b>2 months to 2 weeks</b>.</li>
+      <li>Architected enterprise data platform (Lambda/EC2, OpenSearch, React): <b>60M+ documents/day</b> from 20+ sources at 99.99% uptime, 10k+ users, &lt;1s p95 across 600k+ daily requests.</li>
+      <li>Designed multi-agent system on Claude (Bedrock) with MCP coordination and RAG/GraphRAG; incident-analysis agent cut investigation time <b>3 hours → 3 minutes</b>.</li>
+      <li>Led 5 engineers turning a hackathon prototype (People's Choice Award, 2025) into a production multi-agent reporting system.</li>
+      <li>Built real-time ingestion (SNS/SQS/Kinesis, &lt;5 min latency) and OAuth/rate-limited REST APIs serving 100+ downstream teams; shipped LLM guardrails (prompt-injection defense, PII scrubbing &gt;99.9%, hallucination monitoring) through multiple security reviews.</li>
+      <li>Mentor to 10+ engineers; sets technical direction via design docs and security reviews.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div class="job-head"><h3>Co-founder &amp; Software Development Lead · ForeverBrainTech</h3><span class="when">May 2020 – Jun 2022 · Shanghai (remote)</span></div>
+    <ul>
+      <li>Architected full-stack SaaS behavioral-assessment platform (React, Node.js, PostgreSQL) scaling to <b>100k+ users</b> across 5 provinces; built ML data pipeline end to end.</li>
+      <li>Grew engineering from 0 to 10+ while finishing my degree at UPenn; acquired by HengNao Tech, summer 2022.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div class="job-head"><h3>Research Assistant · UPenn CNDS · Princeton Computational Memory Lab · Penn Medicine</h3><span class="when">Sep 2018 – May 2022 · Philadelphia, PA</span></div>
+    <ul>
+      <li>Contributed to open-source <b>RT-Cloud</b> real-time fMRI framework (<em>NeuroImage</em>, 2022); built remote research platform serving 10k+ participants during COVID-19.</li>
+      <li>Co-authored <b>8 peer-reviewed papers</b> (249+ citations, h-index 8).</li>
+    </ul>
+  </div>
+
+  <h2>Education</h2>
+  <div class="job">
+    <div class="job-head"><h3>NYU Tandon — MS, Cybersecurity (Cyber Fellow)</h3><span class="when">Jan 2026 – Present</span></div>
+    <div class="job-head"><h3>Stanford University — Cybersecurity for Professionals Certificate (in progress; currently AI Security)</h3><span class="when">Dec 2026 – Present</span></div>
+    <div class="job-head"><h3>University of Pennsylvania — BA, Computer Science &amp; Cognitive Science, Magna Cum Laude</h3><span class="when">May 2022</span></div>
+  </div>
+
+  <h2>Toolkit</h2>
+  <div class="skills">
+    <p><b>Trustworthy AI:</b> agent &amp; LLM evaluation, LLM-as-judge, red-teaming, guardrails, prompt-injection defense, PII protection, data governance</p>
+    <p><b>AI/ML:</b> MCP, multi-agent systems, Claude/Bedrock, RAG/GraphRAG, agent harnesses, PyTorch</p>
+    <p><b>Languages &amp; systems:</b> Python, Java, TypeScript, SQL · AWS (Lambda, EC2, API Gateway, S3, SageMaker), Kubernetes, CI/CD · OpenSearch, DynamoDB, Kinesis · React, Node.js</p>
+    <p><b>Security:</b> authN/authZ, fine-grained access control, threat modeling, security reviews</p>
+  </div>
+
+  <button class="print-btn" onclick="window.print()">Print / save as PDF</button>
+</main>
+</body>
+</html>
