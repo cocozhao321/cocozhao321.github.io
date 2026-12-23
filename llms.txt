@@ -48,7 +48,7 @@ An agent a business can rely on has to be evaluated before it ships, limited to 
 
 ## Education
 - MS Cybersecurity, NYU Tandon School of Engineering (Jan 2026 to present, Cyber Fellow scholarship)
-- Cybersecurity for Professionals Certificate, Stanford University (Dec 2026 to present; currently taking AI Security)
+- Cybersecurity for Professionals Certificate, Stanford University (Dec 2026 to present)
 - BA Computer Science & Cognitive Science, University of Pennsylvania (2022, Magna Cum Laude)
 
 ## Publications
