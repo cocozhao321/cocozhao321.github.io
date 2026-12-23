@@ -1,9 +1,9 @@
 # Ke (Coco) Zhao
 
-> Software engineer and tech lead at Amazon (Seattle, WA) who builds trustworthy agentic systems. Leads agent evaluation for a multi-agent customer-service platform and founded the Model Context Protocol (MCP) server that gives AI agents governed access to highly sensitive customer data; builds production AI guardrails (prompt-injection defense, PII protection, hallucination monitoring). 6+ years shipping production software, including 4 at Amazon and 2 as co-founder of ForeverBrainTech (acquired 2022); 8 peer-reviewed papers, 249+ citations, h-index 8. BA Computer Science & Cognitive Science, University of Pennsylvania (Magna Cum Laude, 2022); MS Cybersecurity in progress at NYU Tandon (Cyber Fellow).
+> Software engineer and tech lead at Amazon (Seattle, WA) who owns how AI agents earn trust in production: evaluation, governed data access, and guardrails. She leads agent evaluation strategy, roadmap and release gates for a multi-agent customer-service platform — the shared standard for her organization's agent framework — and founded the Model Context Protocol (MCP) platform that gives AI agents one secure, auditable path to highly sensitive customer data. Systems she owns run at 60M+ documents a day at 99.99% uptime; her multi-agent incident-analysis system cut investigation time from 3 hours to 3 minutes (60x); her MCP framework cut other teams' build time from 2 months to 2 weeks. 6+ years shipping production software: 4+ at Amazon setting technical direction and mentoring 10+ engineers, 2 as co-founder of ForeverBrainTech (grew to 100k+ users, acquired 2022). Published researcher: 8 peer-reviewed papers, 249+ citations, h-index 8. BA Computer Science & Cognitive Science, University of Pennsylvania (Magna Cum Laude, 2022); MS Cybersecurity in progress at NYU Tandon (Cyber Fellow); Cybersecurity for Professionals Certificate in progress at Stanford (currently AI Security).
 
 ## Profile
-- [Personal website](https://cocozhao321.github.io/): bio, experience, footprint, publications, contact
+- [Personal website](https://cocozhao321.github.io/): bio, experience, publications, contact
 - [Résumé](https://cocozhao321.github.io/resume.html): one-page résumé
 - [LinkedIn](https://www.linkedin.com/in/coco-zhao-8555b3126/)
 - [Google Scholar](https://scholar.google.com/citations?user=1sRV25IAAAAJ)
@@ -16,7 +16,9 @@ An agent a business can rely on has to be evaluated before it ships, limited to 
 - Guard: production guardrails for LLM features, including prompt-injection defense, PII detection and scrubbing at >99.9% accuracy, and hallucination monitoring. Has taken AI products through multiple security reviews.
 
 ## Highlights
-- Leads agent evaluation and the MCP platform for AI agents working on highly sensitive customer data
+- Owns agent evaluation end to end — strategy, roadmap, CI/CD release gates, production reliability scoring, red-teaming — for a multi-agent platform on highly sensitive customer data; her framework is the organization's shared standard
+- Founded the MCP platform from first commit to production; AI agents across the organization now reach sensitive data through it
+- Sets technical direction through design docs and security reviews; mentors 10+ engineers; led a team of 5 from hackathon prototype (People's Choice Award, 2025) to production
 - Designed a multi-agent system on Claude (Amazon Bedrock) with MCP and RAG/GraphRAG that cut incident analysis from 3 hours to 3 minutes
 - Led 5 engineers to turn a hackathon prototype, winner of the People's Choice Award at an internal hackathon (2025), into a production multi-agent reporting system
 - Architected an enterprise data platform processing 60M+ documents a day from 20+ sources at 99.99% uptime, serving 10k+ users at <1s p95 latency across 600k+ daily requests and 100+ downstream teams
