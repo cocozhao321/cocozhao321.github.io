@@ -26,15 +26,15 @@
   .back { font-family:system-ui,sans-serif; font-size:.86rem; margin-bottom:1.4rem; }
   .back a { color:var(--accent); text-decoration:none; }
   .print-btn { margin-top:1.6rem; padding:.55rem 1.1rem; border:1px solid var(--rule); border-radius:999px; background:#fffdf9; cursor:pointer; font:inherit; font-family:system-ui,sans-serif; font-size:.88rem; }
-  @page { size:Letter; margin:.45in .55in; }
+  @page { size:Letter; margin:.4in .5in; }
   @media print {
-    body { background:#fff; font-size:10.3pt; line-height:1.34; }
+    body { background:#fff; font-size:9.8pt; line-height:1.3; }
     main { max-width:none; padding:0; }
-    h1 { font-size:20pt; }
+    h1 { font-size:19pt; }
     .sub { margin:.15rem 0 .45rem; font-size:10pt; }
     .contact { padding-bottom:.45rem; font-size:8.8pt; }
-    h2 { margin:.85rem 0 .32rem; }
-    .job { margin-bottom:.6rem; }
+    h2 { margin:.7rem 0 .26rem; }
+    .job { margin-bottom:.48rem; }
     .job h3 { font-size:10.6pt; }
     li { margin:.12rem 0; }
     .skills p { margin:.12rem 0; }
@@ -95,7 +95,7 @@
     <p><b>Security:</b> authN/authZ, fine-grained access control, threat modeling, security reviews</p>
   </div>
 
-  <button class="print-btn" onclick="window.print()">Print / save as PDF</button>
+  <p><a class="print-btn" href="resume.pdf" download style="display:inline-block;text-decoration:none;color:inherit">Download PDF</a> <button class="print-btn" onclick="window.print()">Print</button></p>
 </main>
 </body>
 </html>
